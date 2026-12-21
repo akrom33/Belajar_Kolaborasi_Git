@@ -1,3 +1,3 @@
 nama = "Muhammad Akrom"
-kota = "Yogyakarta"
-peran = "Anggota"
+kota = "Purworejo"
+peran = "Developer"
